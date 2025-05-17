@@ -12,3 +12,6 @@ To start using Custom Uploader, simply download an install the app from the foll
 [<img src="https://media.fenriris.net/talI2/store-badge-obtainium.png/raw" alt="Get it on F-Droid" height="80">](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.nyx.custom_uploader%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FSrS2225a%2Fcustom_uploader%22%2C%22author%22%3A%22SrS2225a%22%2C%22name%22%3A%22Custom%20Uploader%22%2C%22additionalSettings%22%3A%22%7B%5C%22includePrereleases%5C%22%3Afalse%7D%22%7D)
 
 You can also get the latest version of the app from the [releases](https://github.com/SrS2225a/custom_uploader/releases) page.
+
+<br></br>
+**👉 Next:** Continue to the [[Main Screen]] to see how file selection and upload progress work.
