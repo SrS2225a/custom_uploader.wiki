@@ -1,0 +1,13 @@
+Welcome to the Custom Uploader wiki!
+
+Custom Uploader is a user-friendly file uploading tool that makes it easy for you to transfer files to your preferred hosting service. It is designed to be lightweight and efficient, with a straightforward interface that allows you to upload files quickly and easily. With Custom Uploader, you can upload a variety of different file types, including documents, images, videos, and more. The versatile tool is perfect for anyone who needs a reliable and convenient way to upload files for storage or sharing. Whenever you are a business owner, a student, or a professional, Custom Uploader can help you manage and share your files with ease.
+
+This project is under active development. Contributions, bug reports, and feature requests are welcome!
+
+## Features
+* Easily upload anything to your host of choice (images, videos, documents, etc.) with a simple and easy to use interface.
+* Easily create multiple uploaders for different hosts, and switch between them.
+* Upload files from your gallery, camera, or any other app that supports sharing.
+* Import/Export your uploaders to share them with others, with support for sharex's uploader format.
+* Comes with built in uploader presets such at catbox
+* Comes with logs for your uploads so you can easily see the state of them
