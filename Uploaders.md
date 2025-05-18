@@ -3,6 +3,7 @@
 This page walks you through:
 * What an uploader is
 * How to create one
+* How to import/export an uploader
 * How to select an active uploader
 
 <img src="https://github.com/user-attachments/assets/eb22e0f7-6ae4-463d-bdc9-dc0471b9203f" alt="Main Screen" width="300" />
@@ -80,3 +81,33 @@ $json:data.link$
 >[!TIP]
 >If you don’t provide a custom parsing rule, Custom Uploader will attempt to extract a URL automatically from the server response using a built-in regex.
 * **Parse Error Message (optional)** – Extracts a readable error message from a failed response, using the same techniques.
+
+# FTP Uploader
+* Server Address and Port
+* Username / Password
+* Remote Path (the folder where files will be stored)
+* Once saved, FTP uploads will use these credentials and paths when sending files.
+
+# Importing & Exporting HTTP Uploaders
+You can easily **import** and **export** HTTP uploaders to share configurations or back them up.
+>[!NOTE]
+>This feature is only available for HTTP uploaders. FTP uploaders currently do not support import/export.
+## Exporting an Uploader
+To export:
+* Go to the Uploaders screen.
+* Select the uploader and make it active for the one you want to export.
+* Tap the menu (⋮) on the app bar 
+* Select Export to generate a sharable JSON file.
+
+## Importing an Uploader
+To import:
+* Tap the menu (⋮) on the app bar.
+* Select Import to select a valid `.json file file from your device.
+* The uploader will appear in your list, ready to edit or use.
+> [!Tip]
+> You can also use this to download pre-made uploader configs from trusted sources.
+
+# Selecting an Uploder
+Once you’ve created one or more uploaders:
+* Return to the uploaders page
+* Tap the uploader you want to make it active
