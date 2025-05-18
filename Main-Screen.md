@@ -1,5 +1,8 @@
 The **main screen** is your upload dashboard — choose files, track progress, and manage resulting links all in one place. The experience is built to be fast and mobile-friendly, with minimal steps between file selection and result sharing. Below is a breakdown of the main interface:
 
+<img src="https://github.com/user-attachments/assets/2cd88dbd-3121-4a65-83b1-8f435b470295" alt="Main Screen" width="300" />
+
+
 # 1. Choose File(s) button
 Tapping this button opens the file picker to select one or more files for uploading.
 > [!Note]
@@ -21,4 +24,4 @@ Each uploaded file is displayed in a card with the following features:
 
 
 <br />
-👉 Next: Learn how to Create and Select an Uploader to start uploading your files.
+👉 Next: Learn how to [[Create and Select an Uploader|Uploaders]] to start uploading your files.
