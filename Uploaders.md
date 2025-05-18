@@ -75,9 +75,20 @@ album = "Vacation"
   }
 }
 ```
-```
-$json:data.link$
-```
+**Syntax:** `$json:data.link$`
+
+**XML Parsing**
+Use XML path syntax.
+
+**Syntax:** `$xml:files/file[0]/url$`
+
+**Regex Parsing**
+Use regular expressions to match parts of the response.
+* Use the `??` operator to handle multiple matches.
+* Specify a match position using `??1`, `??2`, etc.
+
+**Syntax:** `$regex:https:\/\/example.com\/(.*)??1$`
+
 >[!TIP]
 >If you don’t provide a custom parsing rule, Custom Uploader will attempt to extract a URL automatically from the server response using a built-in regex.
 * **Parse Error Message (optional)** – Extracts a readable error message from a failed response, using the same techniques.
