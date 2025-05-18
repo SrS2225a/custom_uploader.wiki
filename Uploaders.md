@@ -102,7 +102,7 @@ To export:
 ## Importing an Uploader
 To import:
 * Tap the menu (⋮) on the app bar.
-* Select Import to select a valid `.json file file from your device.
+* Select Import to select a valid `.json` file file from your device.
 * The uploader will appear in your list, ready to edit or use.
 > [!Tip]
 > You can also use this to download pre-made uploader configs from trusted sources. This also works for ShareX configs
