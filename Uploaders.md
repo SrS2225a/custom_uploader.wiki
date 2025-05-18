@@ -105,7 +105,7 @@ To import:
 * Select Import to select a valid `.json file file from your device.
 * The uploader will appear in your list, ready to edit or use.
 > [!Tip]
-> You can also use this to download pre-made uploader configs from trusted sources.
+> You can also use this to download pre-made uploader configs from trusted sources. This also works for ShareX configs
 
 # Selecting an Uploder
 Once you’ve created one or more uploaders:
