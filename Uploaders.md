@@ -66,4 +66,4 @@ To import:
 > [!Tip]
 > You can also use this to download pre-made uploader configs from trusted sources. This also works for ShareX configs
 
-**👉 Next:** Learn how to [[Setup Uploaders]] to configure them for the remote file server
+**👉 Next:** Learn how to [[Setup Uploaders|Setting Up Uploaders]] to configure them for the remote file server
