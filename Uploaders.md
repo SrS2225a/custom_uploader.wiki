@@ -30,74 +30,22 @@ To create an new uploader:
 1. Open the app and go to the Uploaders screen.
 2. Tap ➕ Add Uploader.
 3. Choose either HTTP or FTP.
-
-# HTTP Uploader: Simple vs Advanced View
-When creating an **HTTP** uploader, you can switch between:
-## Simple View
-This mode is designed for ease of use. It includes only the most essential fields:
-* **Upload URL** – Where the file should be sent (e.g., https://example.com/upload)
-* **Form Field Name** – The key expected by the server for the file used to identify the file in the request body (e.g., file)
-* **Use File Encoding** – Toggle to send file as encoded content
 > [!TIP]
-> Ideal for public APIs or services with minimal configuration requirements.
+> You can also use some of the template examples (though some of them may require an api key to work, check the hosts site to get one)
 
-## Advanced View
-Advanced View unlocks full control for power users, including:
-* **Upload URL**
-* **Form Data Name**
-* **Use File Encoding**
-* **Headers** - Add custom HTTP headers such as authentication tokens, content types, or any required key-value pairs.
-<br></br>
-**Example**
-```
-Authorization: Bearer <token>
-Content-Type: multipart/form-data
-```
-* **Parameters** -  Query string parameters added to the URL.
-<br></br>
-**Example:**
-```
-https://example.com/upload?token=mytoken&user=me
-```
-* **Arguments** – Key-value pairs sent in the request body alongside the file.
-<br></br>
-```
-user_id = 42
-album = "Vacation"
-```
-* **Parse URL (optional)** – Lets you extract the uploaded file's URL from the response using JSONPath, XMLPath, or Regex.
-<br></br>
-**Example (JSONPath):**
-```json
-{
-  "data": {
-    "link": "https://example.com/file.png"
-  }
-}
-```
-**Syntax:** `$json:data.link$`
+# Editing an Uploaer
+* From the **Uploaders** page, **swipe the uploader to the left.**
+* Make your changes and tap **Save**
 
-**XML Parsing**
-Use XML path syntax.
+# Deleting an Uploader
+* From the **Uploaders** screen, **swipe the uploader to the right.**
+* Confirm deletion when promoted
 
-**Syntax:** `$xml:files/file[0]/url$`
+# Selecting an Uploder
+Once you’ve created one or more uploaders:
+* Return to the uploaders page
+* Tap the uploader you want to make it active
 
-**Regex Parsing**
-Use regular expressions to match parts of the response.
-* Use the `??` operator to handle multiple matches.
-* Specify a match position using `??1`, `??2`, etc.
-
-**Syntax:** `$regex:https:\/\/example.com\/(.*)??1$`
-
->[!TIP]
->If you don’t provide a custom parsing rule, Custom Uploader will attempt to extract a URL automatically from the server response using a built-in regex.
-* **Parse Error Message (optional)** – Extracts a readable error message from a failed response, using the same techniques.
-
-# FTP Uploader
-* Server Address and Port
-* Username / Password
-* Remote Path (the folder where files will be stored)
-* Once saved, FTP uploads will use these credentials and paths when sending files.
 
 # Importing & Exporting HTTP Uploaders
 You can easily **import** and **export** HTTP uploaders to share configurations or back them up.
@@ -118,7 +66,4 @@ To import:
 > [!Tip]
 > You can also use this to download pre-made uploader configs from trusted sources. This also works for ShareX configs
 
-# Selecting an Uploder
-Once you’ve created one or more uploaders:
-* Return to the uploaders page
-* Tap the uploader you want to make it active
+**👉 Next:** Learn how to [[Setup Uploaders]] to configure them for the remote file server
